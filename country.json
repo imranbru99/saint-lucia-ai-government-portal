@@ -1,0 +1,419 @@
+{
+  "name": "Saint Lucia",
+  "slug": "saint-lucia",
+  "iso2": "LC",
+  "accent": "#66CCFF",
+  "capital": "Castries",
+  "officialName": "Saint Lucia",
+  "tagline": "Castries desks for the Pierre administration",
+  "population": "About 180,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names Prime Minister Philip J. Pierre and acting Governor-General Felix Finisterre",
+    "Uses the health, education, finance and equity portfolios of this Cabinet",
+    "Routes by district and community, from Castries and Gros Islet to Vieux Fort and Soufrière"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "infrastructure",
+    "agriculture",
+    "equity"
+  ],
+  "nationalFocus": "District counters under Prime Minister Philip J. Pierre's Cabinet in Castries.",
+  "geo": {
+    "levels": [
+      "District",
+      "Community",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Castries",
+        "districts": [
+          {
+            "name": "Castries",
+            "areas": [
+              "Central Castries",
+              "Marchand"
+            ]
+          },
+          {
+            "name": "Babonneau",
+            "areas": [
+              "Babonneau",
+              "Fond Assau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gros Islet",
+        "districts": [
+          {
+            "name": "Gros Islet",
+            "areas": [
+              "Gros Islet",
+              "Beausejour"
+            ]
+          },
+          {
+            "name": "Monchy",
+            "areas": [
+              "Monchy",
+              "La Borne"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vieux Fort",
+        "districts": [
+          {
+            "name": "Vieux Fort",
+            "areas": [
+              "Vieux Fort",
+              "Laborie road"
+            ]
+          },
+          {
+            "name": "Augier",
+            "areas": [
+              "Augier",
+              "Pierrot"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Soufrière",
+        "districts": [
+          {
+            "name": "Soufrière",
+            "areas": [
+              "Soufrière",
+              "Fond Bernier"
+            ]
+          },
+          {
+            "name": "Choiseul",
+            "areas": [
+              "Choiseul",
+              "La Fargue"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Prime Minister leads the Cabinet. The Governor-General represents the King.",
+  "executive": "King Charles III is head of state. Felix Finisterre is acting Governor-General. Philip J. Pierre is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Saint Lucia citizen desk for Prime Minister Philip J. Pierre's Cabinet in Castries, including Health and Wellness, Education, and the Ministry of Finance.",
+  "sources": [
+    "https://www.govt.lc/",
+    "https://en.wikipedia.org/wiki/Philip_J._Pierre"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health, Wellness and Elderly Affairs",
+      "icon": "HeartPulse",
+      "description": "The health ministry for public hospitals, wellness centres and elderly-affairs services in the districts.",
+      "services": [
+        {
+          "name": "Wellness-centre card",
+          "description": "Open a card at the wellness centre for your community."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the wellness centre for a referral into a public hospital."
+        },
+        {
+          "name": "Elderly-affairs enquiry",
+          "description": "Ask the elderly-affairs side about a service for an older person in the district."
+        }
+      ],
+      "commonIssues": [
+        "Card still held in another district",
+        "Referral has no centre stamp",
+        "Enquiry missing the identity document"
+      ],
+      "documentTips": [
+        "Bring a photo identity document.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a wellness-centre card",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "Castries and Vieux Fort are different centres."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Name the community",
+              "body": "A district name alone is too broad."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The education ministry for public schools, sustainable-development learning programmes and vocational training in the districts.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Apply for a place in a public school through the education office."
+        },
+        {
+          "name": "School-record extract",
+          "description": "Request the school record an employer has asked to see."
+        },
+        {
+          "name": "Skills-course enrolment",
+          "description": "Enrol a learner in a vocational course the ministry is running."
+        }
+      ],
+      "commonIssues": [
+        "School says the community is outside its zone",
+        "Record uses an old spelling",
+        "Course full for the district"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity are required.",
+        "Ask the office to follow the birth certificate."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a public-school place",
+          "steps": [
+            {
+              "title": "Name the community",
+              "body": "Gros Islet and Soufrière do not share one roll."
+            },
+            {
+              "title": "Match the birth certificate",
+              "body": "Two spellings cause the extract to be questioned."
+            },
+            {
+              "title": "Name the district",
+              "body": "A national advertisement is not a class list."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance, Economic Development and the Youth Economy",
+      "icon": "Banknote",
+      "description": "The finance ministry, which also holds economic development and the youth economy in the Pierre administration.",
+      "services": [
+        {
+          "name": "Tax-account question",
+          "description": "Ask inland revenue about a tax account for a Castries or Vieux Fort business."
+        },
+        {
+          "name": "Youth-economy programme",
+          "description": "Ask whether a young person can apply to a youth-economy programme then open."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a treasury receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Account still filed in another district",
+        "Application missing the district",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Quote any account number and the district.",
+        "Name the community and the proposed activity."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a tax account",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "A business name is not unique."
+            },
+            {
+              "title": "Name the community",
+              "body": "A national form without a place is returned."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure, Ports and Transport",
+      "icon": "Bus",
+      "description": "The infrastructure ministry for roads, ports, transport and physical development in the districts.",
+      "services": [
+        {
+          "name": "Road-project status",
+          "description": "Ask which project covers a district road between two communities."
+        },
+        {
+          "name": "Driving-permit renewal",
+          "description": "Renew a driving permit through the transport side."
+        },
+        {
+          "name": "Port-pass enquiry",
+          "description": "Ask how a port pass is requested for a named port."
+        }
+      ],
+      "commonIssues": [
+        "Local name does not match the project",
+        "Permit photo rejected",
+        "Request missing the employer"
+      ],
+      "documentTips": [
+        "Give the two communities.",
+        "The office publishes the photo rules."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a district road project",
+          "steps": [
+            {
+              "title": "Give both communities",
+              "body": "A hillside nickname is not the project."
+            },
+            {
+              "title": "Name the district of the counter",
+              "body": "A Vieux Fort file is not a Castries file."
+            },
+            {
+              "title": "Name the port",
+              "body": "Castries and Vieux Fort are not the same pass."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Fisheries and Food Security",
+      "icon": "Fish",
+      "description": "The agriculture ministry for farms, fisheries, food security and rural services in the districts.",
+      "services": [
+        {
+          "name": "Farmer listing",
+          "description": "List a holding with the agriculture office."
+        },
+        {
+          "name": "Fishing-licence question",
+          "description": "Ask what licence a small boat needs."
+        },
+        {
+          "name": "Food-security support",
+          "description": "Ask whether a listed farmer is on a food-security support list."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only as near the highway",
+        "Licence still in a retired owner's name",
+        "Name missing after a community move"
+      ],
+      "documentTips": [
+        "Name the community and the crop.",
+        "Name the boat and the district."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm holding",
+          "steps": [
+            {
+              "title": "Name the community",
+              "body": "The office files by community."
+            },
+            {
+              "title": "Name the boat",
+              "body": "A bay name is not a licence."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new list is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "equity",
+      "name": "Ministry of Equity, Social Justice and Empowerment",
+      "icon": "HandHeart",
+      "description": "The equity ministry for social-justice programmes and community empowerment, separate from the health ministry's clinical file.",
+      "services": [
+        {
+          "name": "Assistance application",
+          "description": "Apply for a social-assistance programme through the district office."
+        },
+        {
+          "name": "Payment complaint",
+          "description": "Report a missed assistance payment."
+        },
+        {
+          "name": "Community-group registration",
+          "description": "Register a community group so it can work with the ministry."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the household documents",
+        "Complaint has no identity number and no month",
+        "Registration missing the district letter"
+      ],
+      "documentTips": [
+        "Every person you list needs an identity document.",
+        "Quote both."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            },
+            {
+              "title": "Name the community",
+              "body": "A group without a place is not registered."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
